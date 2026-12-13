@@ -1,9 +1,69 @@
-### Hi there 👋
+<h1 align="center">Hi, I'm Amine Ouchaadid 👋</h1>
 
-I'm Amine from Morocco, I'm a student at 1337_Future_Is_Loading coding school, I'm now learning the c language, please feel free to check out my content, and you can check out my twitter at twitter.com/AmineOuchaadid or my linkedin at linkedin.com/in/Amine-Ouchaadid .
+<h3 align="center">
+Python Backend Developer | AI Integrations & Automation
+</h3>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/amine-ouchaadid-20831020a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-<a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/levi/aouchaad" alt="aouchaad's 42 stats" /></a>
+---
 
+## 👨‍💻 About Me
 
-[![amindid's GitHub stats](https://github-readme-stats.vercel.app/api?username=amindid)](https://github.com/amindid/github-readme-stats)
+Python Backend Developer and software engineering student
+at 42 Paris, with professional experience in REST APIs,
+CRM/ERP systems and business process automation.
+
+- 🔭 Building backend applications and scalable APIs
+- 🌱 Exploring AI integrations and intelligent automation
+- 🎓 Software engineering at 42 Paris
+- 🚀 Open to alternance opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+[![Languages](https://skillicons.dev/icons?i=python,c,cpp,js,bash)](https://skillicons.dev)
+
+### Backend & Databases
+
+[![Backend](https://skillicons.dev/icons?i=django,fastapi,postgres,redis,mysql)](https://skillicons.dev)
+
+### DevOps & Tools
+
+[![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,git,github,elasticsearch)](https://skillicons.dev)
+
+### Frontend
+
+[![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)](https://skillicons.dev)
+
+---
+
+## 🎯 Current Focus
+
+- Backend architecture & scalable APIs
+- LLM and AI API integrations
+- Intelligent workflow automation
+- Containerization & orchestration
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=amindid&show_icons=true&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amindid&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=amindid&theme=tokyonight&hide_border=true"/>
+</p>
