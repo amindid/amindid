@@ -5,8 +5,8 @@ Python Backend Developer | AI Integrations & Automation
 </h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amine-ouchaadid-20831020a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/amine-ouchaadid/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
