@@ -14,26 +14,24 @@ Python Backend Developer | AI Integrations & Automation
 
 ## 👨‍💻 About Me
 
-Python Backend Developer and software engineering student
-at 42 Paris, with professional experience in REST APIs,
-CRM/ERP systems and business process automation.
+Python Backend Developer and software engineering student at 42 Paris, with professional experience in REST APIs, CRM/ERP systems and business process automation.
 
-- 🔭 Building backend applications and scalable APIs
+- 🔭 Building reliable backend applications and scalable APIs
 - 🌱 Exploring AI integrations and intelligent automation
-- 🎓 Software engineering at 42 Paris
-- 🚀 Open to alternance opportunities
+- 📍 Based in Paris, France
+- 🚀 Actively seeking an alternance in backend development
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
-
-[![Languages](https://skillicons.dev/icons?i=python,c,cpp,js,bash)](https://skillicons.dev)
-
 ### Backend & Databases
 
-[![Backend](https://skillicons.dev/icons?i=django,fastapi,postgres,redis,mysql)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,mysql)](https://skillicons.dev)
+
+### Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=python,c,cpp,js,bash)](https://skillicons.dev)
 
 ### DevOps & Tools
 
@@ -47,23 +45,21 @@ CRM/ERP systems and business process automation.
 
 ## 🎯 Current Focus
 
-- Backend architecture & scalable APIs
+- Backend architecture & API design
 - LLM and AI API integrations
 - Intelligent workflow automation
 - Containerization & orchestration
 
 ---
 
-## 📊 GitHub Analytics
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amindid&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amindid&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amindid&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+---
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=amindid&theme=tokyonight&hide_border=true"/>
+  <i>Building reliable backends. Connecting intelligent systems. Automating the repetitive.</i>
 </p>
